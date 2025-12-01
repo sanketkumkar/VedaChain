@@ -1,0 +1,7 @@
+{
+  "name": "VedaChain - Ayurvedic Traceability",
+  "description": "A blockchain-based traceability system for the Ayurvedic herbal supply chain, ensuring authenticity from harvest to home.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
